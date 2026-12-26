@@ -64,5 +64,148 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ajel News is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ajel.sa/
+Ajel News (صحيفة عاجل) is a Saudi Arabian online newspaper founded in 2007, delivering timely news across Saudi Arabia, the Gulf region, and the world. The site offers comprehensive coverage of local, regional, and international events with a focus on professionalism, credibility, and objectivity. It provides multilingual editions in Arabic, English, Urdu, Spanish, French, Indonesian, Bengali, Hindi, Russian, and Turkish, catering to a diverse audience. The platform includes sections for latest news, opinion pieces, and a searchable archive, and integrates a Cloudflare AI search API for content discovery.
+
+**Areas:** News · Media · Saudi Arabia · Arabic · Multilingual
+
+## Ajel News on APIs.io
+
+Everything profiled for Ajel News is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ajel-sa/](https://apis.io/providers/ajel-sa/)** — or go straight to one of the APIs or properties below.
+
+### APIs (10)
+
+- [Ajel News Articles API](https://apis.io/apis/ajel-sa/ajel-sa-articles-api/) — The Articles API from Ajel News, for articles.
+- [Ajel News Breaking API](https://apis.io/apis/ajel-sa/ajel-sa-breaking-api/) — The Breaking API from Ajel News, for breaking.
+- [Ajel News Guides API](https://apis.io/apis/ajel-sa/ajel-sa-guides-api/) — The guides API from Ajel News, for guides.
+- [Ajel News Languages API](https://apis.io/apis/ajel-sa/ajel-sa-languages-api/) — The Languages API from Ajel News, for languages.
+- [Ajel News Latest API](https://apis.io/apis/ajel-sa/ajel-sa-latest-api/) — The Latest API from Ajel News, for latest.
+- [Ajel News Meta API](https://apis.io/apis/ajel-sa/ajel-sa-meta-api/) — The meta API from Ajel News, for meta.
+- [Ajel News News API](https://apis.io/apis/ajel-sa/ajel-sa-news-api/) — The news API from Ajel News, for news.
+- [Ajel News Search API](https://apis.io/apis/ajel-sa/ajel-sa-search-api/) — The Search API from Ajel News, for search.
+- [Ajel News Sections API](https://apis.io/apis/ajel-sa/ajel-sa-sections-api/) — The Sections API from Ajel News, for sections.
+- [Ajel News Topics API](https://apis.io/apis/ajel-sa/ajel-sa-topics-api/) — The Topics API from Ajel News, for topics.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Ajel News Agentic Access](https://apis.io/agentic-access/ajel-sa/ajel-sa-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ArticleResult](https://apis.io/schemas/ajel-sa/ajel-sa-article-result/)
+- [GuideList](https://apis.io/schemas/ajel-sa/ajel-sa-guide-list/)
+- [GuideResult](https://apis.io/schemas/ajel-sa/ajel-sa-guide-result/)
+- [Health](https://apis.io/schemas/ajel-sa/ajel-sa-health/)
+- [NewsList](https://apis.io/schemas/ajel-sa/ajel-sa-news-list/)
+- [SectionList](https://apis.io/schemas/ajel-sa/ajel-sa-section-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ajel Sa Context](https://apis.io/jsonld/ajel-sa/ajel-sa-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ajel News API Rules](https://apis.io/rules/ajel-sa/ajel-sa-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ajel News Authentication](https://apis.io/security/ajel-sa/ajel-sa-authentication/)
+- [Ajel News Domain Security](https://apis.io/security/ajel-sa/ajel-sa-domain-security/)
+- [Ajel News Vulnerability Disclosure](https://apis.io/security/ajel-sa/ajel-sa-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Ajel News Scopes](https://apis.io/scopes/ajel-sa/ajel-sa-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ajel.sa/)
+- [Documentation](https://ajel.sa/ai/docs)
+- [API reference](https://ajel.sa/llms.txt)
+- [Terms of service](https://ajel.sa/terms)
+- [Privacy policy](https://ajel.sa/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 48.9** — developing · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 66.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 51.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 42.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ajel-sa/](https://apis.io/providers/ajel-sa/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ajel News: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ajel-sa/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
